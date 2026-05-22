@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Carlos Ruiz",
+      "email": "admin@taskflow.local",
+      "password": "admin123",
+      "role": "ADMIN",
+      "createdAt": "2026-05-01T08:00:00.000Z",
+      "updatedAt": "2026-05-01T08:00:00.000Z"
+    },
+    {
+      "id": "user-ana",
+      "name": "Ana Torres",
+      "email": "ana@taskflow.local",
+      "password": "user123",
+      "role": "USER",
+      "createdAt": "2026-05-02T08:00:00.000Z",
+      "updatedAt": "2026-05-02T08:00:00.000Z"
+    },
+    {
+      "id": "user-lina",
+      "name": "Lina Perez",
+      "email": "lina@taskflow.local",
+      "password": "user123",
+      "role": "USER",
+      "createdAt": "2026-05-03T08:00:00.000Z",
+      "updatedAt": "2026-05-03T08:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-architecture",
+      "title": "Definir arquitectura inicial",
+      "description": "Documentar la separacion por capas y validar que cada modulo tenga una responsabilidad clara.",
+      "status": "completed",
+      "dueDate": "2026-05-12",
+      "userId": "user-ana",
+      "createdAt": "2026-05-02T09:00:00.000Z",
+      "updatedAt": "2026-05-12T16:00:00.000Z"
+    },
+    {
+      "id": "task-router",
+      "title": "Implementar router SPA",
+      "description": "Configurar rutas publicas, privadas, guards por rol y fallback 404 con History API.",
+      "status": "in_progress",
+      "dueDate": "2026-05-24",
+      "userId": "user-ana",
+      "createdAt": "2026-05-10T10:00:00.000Z",
+      "updatedAt": "2026-05-15T11:00:00.000Z"
+    },
+    {
+      "id": "task-profile",
+      "title": "Pulir modulo de perfil",
+      "description": "Permitir edicion de datos personales y eliminacion de cuenta propia desde la vista de perfil.",
+      "status": "pending",
+      "dueDate": "2026-05-27",
+      "userId": "user-ana",
+      "createdAt": "2026-05-14T14:00:00.000Z",
+      "updatedAt": "2026-05-14T14:00:00.000Z"
+    },
+    {
+      "id": "task-admin",
+      "title": "Revisar roles del panel admin",
+      "description": "Comprobar que solo ADMIN pueda administrar usuarios y consultar tareas globales.",
+      "status": "in_progress",
+      "dueDate": "2026-05-25",
+      "userId": "user-admin",
+      "createdAt": "2026-05-09T13:00:00.000Z",
+      "updatedAt": "2026-05-16T15:00:00.000Z"
+    },
+    {
+      "id": "task-docs",
+      "title": "Preparar entrega del proyecto",
+      "description": "Actualizar README, comandos de inicio y credenciales de prueba para el equipo.",
+      "status": "pending",
+      "dueDate": "2026-05-30",
+      "userId": "user-lina",
+      "createdAt": "2026-05-11T09:30:00.000Z",
+      "updatedAt": "2026-05-11T09:30:00.000Z"
+    }
+  ]
+}
